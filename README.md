@@ -223,7 +223,7 @@ python visualization/visualization_PRISMA.py
 ```
 
 ## Citation
-
+Preprint:
 ```bibtex
 @misc{pham2026evaluatingagenticbioinformaticsfunction,
       title={Evaluating Agentic Bioinformatics through Function, Evidence, and Validation}, 
@@ -233,5 +233,19 @@ python visualization/visualization_PRISMA.py
       archivePrefix={arXiv},
       primaryClass={cs.AI},
       url={https://arxiv.org/abs/2607.27556}, 
+}
+```
+
+Briefings in Bioinformatics:
+```bibtex
+@article{pham2026evaluating,
+  title={Evaluating agentic bioinformatics through functionality, evidence, and validation},
+  author={Pham, Phuc and Hy, Truong-Son},
+  journal={Briefings in Bioinformatics},
+  volume={27},
+  number={6},
+  pages={bbag650},
+  year={2026},
+  publisher={Oxford University Press}
 }
 ```
